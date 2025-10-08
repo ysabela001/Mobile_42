@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@clerk/clerk-expo": "^2.10.5",
+    "expo-secure-store": "^14.2.3"
+  }
+}
